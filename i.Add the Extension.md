@@ -158,18 +158,9 @@ If you are adding a deep link / custom url scheme to be able to launch your appl
 
 The Branch SDK requires a few additions to the Info plist and Entitlements section of your application to correctly configure your application. These are listed in the sections below.
 
-Importantly though the Branch SDK is implemented as a dynamic framework, which means you need to package the dynamic framework and dependencies in a `Frameworks` directory at the root level of your application.
+Note: As of version 3.1 the extension now packages the Branch iOS framework code internal to the application. **You no longer need to add the Framework**.
 
 
-### Dynamic Framework
-
-The Branch iOS SDK is implemented as a dynamic framework. This means that the framework must be packaged and signed with your application for runtime (dynamic) execution.
-
-To correctly package a dynamic framework with AIR you need to create a `Frameworks` directory at the root level of your application package i.e. alongside your SWF. Make sure you name the directory exactly as listed with correct capitalisation.
-
-In this directory, place all of the files contained in the `build/Frameworks` directory alongside the ANE, including the framework and dependent dylib files. 
-
-Make sure you are using at least version 30 of the AIR SDK, so when packaging your IPA AIR will sign the dynamic frameworks with your application identity.
 
 
 

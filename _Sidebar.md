@@ -15,10 +15,11 @@ Setup the Extension
 Usage
 
 1. [[Initialisation|u.Initialisation]]
-2. [[User Identity|u.User Identity]]
-3. [[Link Parameters|u.Link Parameters]]
-4. [[Referral Credits|u.Referral Credits]]
-5. [[Event Tracking|u.Event Tracking]]
+2. [[Deep Links|u.Deep Links]]
+3. [[User Identity|u.User Identity]]
+4. [[Link Parameters|u.Link Parameters]]
+5. [[Referral Credits|u.Referral Credits]]
+6. [[Event Tracking|u.Event Tracking]]
 
 
 --- 

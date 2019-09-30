@@ -19,7 +19,7 @@ Branch.instance.addEventListener( BranchEvent.INIT_SUCCESS, init_successHandler 
 				
 function init_successHandler( event:BranchEvent ):void
 {
-    trace( event.type + "::" + event.informations );
+    trace( event.type + "::" + event.data );
     
     // params are the deep linked params associated with the link that the user clicked before showing up
     // params will be empty if no data found
@@ -27,7 +27,7 @@ function init_successHandler( event:BranchEvent ):void
 		
 function init_failedHandler( event:BranchEvent ):void
 {
-    trace( event.type + "::" + event.informations );
+    trace( event.type + "::" + event.data );
 }
 ```
 
@@ -42,7 +42,6 @@ For example, to force the SDK to use your test key:
 Branch.instance.initSession(
         new BranchOptions()
                 .setUseTestKey()
-                .setDelayInitToCheckForSearchAds()
 );
 ```
 
